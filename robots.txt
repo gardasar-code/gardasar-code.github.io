@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://dargan.org/sitemap.xml
 Sitemap: https://dargan.org/Di2Field/sitemap.xml
+Sitemap: https://dargan.org/levante-keyshift/sitemap.xml
